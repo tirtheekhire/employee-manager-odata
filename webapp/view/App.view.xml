@@ -1,0 +1,14 @@
+<mvc:View controllerName="com.example.employeeodata.employeeodata.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+        <pages>
+            <Page title="{i18n>title}">
+            <content>
+                    <Text text="Employee OData Demo"/>
+                </content>
+            </Page>
+        </pages>
+    </App>
+
+</mvc:View>

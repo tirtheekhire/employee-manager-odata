@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx
+Version="1.0"
+xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx">
+
+<edmx:DataServices
+xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata"
+m:DataServiceVersion="2.0">
+
+<Schema
+Namespace="EmployeeService"
+xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+
+<EntityType Name="Employee">
+    <Key>
+        <PropertyRef Name="EmployeeId"/>
+    </Key>
+    
+    <Property Name="EmployeeId" Type="Edm.String" Nullable="false"/>
+    <Property Name="Name" Type="Edm.String"/>
+    <Property Name="Role" Type="Edm.String"/>
+    <Property Name="Status" Type="Edm.String"/>
+</EntityType>
+
+<EntityContainer
+Name="EmployeeContainer"
+m:IsDefaultEntityContainer="true">
+
+<EntitySet
+Name="Employees"
+EntityType="EmployeeService.Employee"/>
+</EntityContainer>
+
+</Schema>
+</edmx:DataServices>
+</edmx:Edmx>
